@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+title: "AMR Prediction ML Pipeline Reproduction"
+message: "If you use this reproduction repository, please cite it using the metadata from this file."
+type: software
+authors:
+  - given-names: "Ali"
+    family-names: "Almansoor"
+    orcid: "https://orcid.org/0009-0000-4666-2286"
+repository-code: "https://github.com/AliAlmansoor4SpaceConnect/AMR-prediction-ML-pipeline-reproduction"
+abstract: "An independent reproduction and systematic study of machine learning pipelines for antimicrobial resistance (AMR) prediction."
+keywords:
+  - antimicrobial resistance
+  - machine learning
+  - bioinformatics
+  - reproducibility
+license: MIT
+version: 0.1.0
+date-released: 2026-12-23
+references:
+  - type: article
+    title: "A systematic analysis of machine learning pipelines for robust antimicrobial resistance prediction"
+    authors:
+      - family-names: "Aselstyne"
+        given-names: "Alex"
+      - family-names: "Karthik"
+        given-names: "Enamundram Naga"
+      - family-names: "El Azami"
+        given-names: "Meriem"
+      - family-names: "Pogorelcnik"
+        given-names: "Romain"
+      - family-names: "Fournier"
+        given-names: "Quentin"
+      - family-names: "Chandar"
+        given-names: "Sarath"
+    year: 2026
+    doi: "10.64898/2026.06.28.734076"
